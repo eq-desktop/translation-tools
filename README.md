@@ -10,13 +10,14 @@ Simple script to extract translatable texts from `.qml` and `.js` files, manage 
 ## Usage
 
 ```bash
-python trman.py -s <source-folder> -t <translations-folder>
+./trman.sh -s <source-folder> -t <translations-folder>
 ```
 
 ### Example
 
 ```bash
-python trman.py -s . -t eqsh/translations
+./trman.sh -s . -t eqsh/translations
+languages: de_DE,en_US,es_ES,it_IT,ja_JA
 ```
 
 1. The script extracts texts from `.qml` and `.js` files in the source folder.
